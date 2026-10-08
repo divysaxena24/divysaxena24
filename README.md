@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=800&color=00C9FF&center=true&vCenter=true&width=700&lines=Second-Year+B.Tech+CSE+Student;Aspiring+Software+Developer;Full-Stack+Web+Developer;AI+%26+System+Design+Enthusiast;Open+Source+Contributor+%7C+GSSoC+%26+OSCI;Campus+Ambassador+at+Zuno+Found+It" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=800&color=00C9FF&center=true&vCenter=true&width=750&lines=B.Tech+CSE+Student+%40+SRM+University+AP;Ex-Research+Intern+%40+IIIT+Hyderabad;AI+Automation+%26+Full-Stack+Developer;Machine+Learning+%26+Parallel+Computing;Open+Source+Contributor+%7C+GSSoC+%26+OSCI" />
 </h3>
 
 <p align="center">
@@ -21,9 +21,6 @@
   <a href="https://www.linkedin.com/in/divyasaxena24">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.codechef.com/users/coder_805">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
-  </a>
   <a href="https://leetcode.com/u/divya_2402/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
@@ -36,99 +33,88 @@
 
 ## 🚀 About Me
 
-🎓 **B.Tech CSE Student at SRM University AP (2024 - 2028)** | **CGPA: 9.4**  
-👨‍💻 **AI Automation & Web Development Intern at PIVOT**  
-🌐 **Campus Ambassador at Zuno Found It**  
-🧠 **Open Source Contributor at GSSoC & OSCI**
-
-I’m a focused Computer Science student building **real-world scalable applications** and strengthening my foundations in **DSA, System Design, and Backend Development**.  
-My goal is to leverage AI and Full-Stack expertise to solve complex problems and contribute to high-impact engineering teams.
+🎓 **B.Tech in Computer Science Engineering** at **SRM University AP** (2024 – 2028) | **CGPA: 9.25/10**  
+🔬 **Ex-Research Intern** in Parallel Computing & Graph Algorithms at **IIIT Hyderabad**  
+🤖 **Ex-AI Automation & Web Development Intern** at **PIVOT Automations**  
+💡 **Hackathon Enthusiast**: Top 45 Team in **Smart India Hackathon 2025 & 2026** | Runner-Up at **Reckon 7.0 Hackathon**  
+🧠 **Open Source Contributor**: 45+ PRs submitted, 18+ merged across 5+ repositories (**GSSoC** & **OSCI**)
 
 ---
 
-## 🧰 Tech Stack
+## 💼 Experience
+
+### 🔬 **Research Intern — Parallel Computing & Graph Algorithms**
+**International Institute of Information Technology Hyderabad (IIITH)** *(May 2026 – July 2026 | Hyderabad, India)*  
+*Supervised by Prof. Kishore Kothapalli, Dean of Academics*  
+- **Graph Algorithm Optimization:** Optimized BFS-based triangle counting on large-scale graphs using OpenMP and edge-level parallelism, achieving a **6x speedup (900ms → 150ms)** on the SNAP ego-Facebook dataset (88K nodes, 1.3M edges).  
+- **Concurrency & Synchronization:** Implemented horizontal edge filtering to reduce thread synchronization overhead, improving scalability across 8+ CPU cores with minimal lock contention and cache-coherency overhead.  
+- **Research Documentation:** Produced comprehensive technical reports documenting algorithmic optimizations, performance benchmarks, and parallel design patterns.
+
+---
+
+### 🤖 **AI Automation and Web Development Intern**
+**PIVOT Automations** *(Feb 2026 – Apr 2026 | Remote)*  
+- **Workflow Automation:** Built 20+ n8n automation workflows, reducing manual process time by **40%** across client ticket routing, document processing, and email pipelines.  
+- **API Engineering:** Designed and deployed fault-tolerant REST APIs orchestrating **1,000+ monthly automated executions** with retry mechanisms, async notifications, and error handling.  
+- **SaaS Integrations:** Integrated third-party platforms (Slack, Google Workspace, ticketing systems) using custom JavaScript handlers, improving data consistency and reducing human error by **95%**.
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css,tailwind,react,nextjs,nodejs,express,mongodb,postgres,mysql,aws,git,github,vercel,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,python,ts,js,react,nextjs,nodejs,express,fastapi,postgres,mongodb,mysql,redis,docker,aws,githubactions,vercel,git,linux,postman&theme=dark" />
 </p>
 
-### 💻 Programming Languages
-**Java (DSA)**, **JavaScript**, **Python**, **HTML**, **CSS**
-
-### 📚 Libraries / Frameworks
-**Bootstrap**, **React**, **Node.js**, **Express.js**, **EJS**, **MERN Stack**, **Next.js**
-
-### 🛠️ Tools / Platforms
-**Git**, **VS Code**, **GitHub**, **Vercel**, **Render**
-
-### 🗄️ Databases
-**MySQL**, **MongoDB**, **Supabase (PostgreSQL)**
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/216656982-21bdf56f-7d91-4b39-97c4-bf9d6f64db84.gif" width="80" />
-</p>
+- 💻 **Languages:** Java (Primary), Python, TypeScript, JavaScript
+- 🤖 **AI / ML & NLP:** scikit-learn, XGBoost, Pandas, NumPy, Feature Engineering, Hyperparameter Tuning, Model Evaluation, NLTK, TF-IDF, Groq LLM, Prompt Engineering, SHAP, FAISS, Neural Networks, Backpropagation, CNNs, LSTMs
+- ☁️ **MLOps & DevOps:** MLflow, FastAPI, Docker, AWS (EC2, S3), GitHub Actions (CI/CD), Vercel, Streamlit, n8n
+- 🗄️ **Backend & Databases:** REST APIs, PostgreSQL, MongoDB, MySQL, Redis, Drizzle ORM, OAuth 2.0, Node.js, Express.js
+- ⚛️ **Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS
+- 🧪 **Testing & Tools:** Vitest, Integration Testing, E2E Testing, Git, GitHub, Linux, Postman
 
 ---
 
-## 🌱 Currently Learning
+## 🚀 Featured Projects
 
-- 📊 **Advanced Data Structures & Algorithms (Java + Python)**  
-- 🗄️ **DBMS, Operating Systems, OOPS**  
-- 🌐 **Scalable Web Applications**  
-- 🤖 **Applied AI in Web Products**
-
----
-
-## 🛠️ Featured Projects
-
-### 🚀 Mentorix - AI Career Growth Platform
-💡 Full-stack platform featuring resume analysis using Groq LPU, secure auth with Clerk, and async workflows with Inngest.
-
-**Tech:** Next.js, TypeScript, Neon PostgreSQL, Drizzle ORM, Clerk, Inngest, Groq LPU
+### 🧠 [Saarthi — GenAI Career Intelligence Platform](https://github.com/divysaxena24/Saarthi) | [Live Demo](https://saarthi-cyan.vercel.app/)
+> Production-grade GenAI career intelligence platform delivering personalized resume optimization, career coaching, and roadmap generation.
+- **Tech Stack:** Next.js, TypeScript, PostgreSQL, Drizzle ORM, Groq LLMs, Inngest, Clerk, Docker, GitHub Actions
+- **Key Features:** Engineered LLM-powered AI agents for multi-step career workflows and built a 3-pane Resume Architect featuring real-time diagnostics, live preview, PDF export, and low-latency Groq LPU inference.
 
 ---
 
-### 💰 Trackify - AI Price Monitoring System
-🚀 Automated price tracking and notification system with a Chrome Extension for one-click product tracking.
-
-**Tech:** Next.js, Firecrawl, Node.js, Web Scraping, Cron Jobs, Chrome APIs
-
----
-
-### 🛡️ HeartRoofers - Rental Marketplace
-🏠 Hostel discovery platform with advanced search, secure 15+ REST API endpoints, and Cloudinary integration.
-
-**Tech:** Node.js, Express.js, MongoDB, Cloudinary, Joi, Passport.js
+### 🛡️ [JobClarity — ML-Based Job Fraud Detection](https://github.com/divysaxena24/JobClarity) | [Live Demo](https://jobclarity.vercel.app/)
+> Microservice platform predicting fraudulent job postings using machine learning and explainable AI.
+- **Tech Stack:** Python, XGBoost, FastAPI, Next.js, scikit-learn, MLflow, SHAP, Docker, GitHub Actions, Vercel
+- **Key Features:** Achieved an **82% F1-score** training an XGBoost classifier on 17,880+ job postings. Integrated MLflow for experiment tracking, SHAP for model interpretability, and FastAPI microservice with inference caching.
 
 ---
 
-## 🌍 Experience
-
-### 🤖 PIVOT — *AI Automation & Web Development Intern* (Feb 2026 - Present)
-- Developing scalable automation systems using JavaScript and REST APIs.
-- Optimized workflows reducing manual time by 40% through automation pipelines.
-
-### 🌐 GirlScript Summer of Code & OSCI — *Open Source Contributor*
-- Contributed to **5+ project repos** with **18+ merged PRs** out of 45+ submissions.
-- Improved features, performance, and overall code quality in distributed team environments.
+### 🎯 [SkillSync — NLP-Powered Resume-Job Description Matching](https://github.com/divysaxena24/SkillSync) | [Live Demo](https://skill1sync.streamlit.app/)
+> Automated NLP application quantifying candidate-role compatibility and pinpointing skill gaps.
+- **Tech Stack:** Python, NLP, TF-IDF, Cosine Similarity, Streamlit, Docker, pytest, GitHub Actions (CI/CD), GHCR
+- **Key Features:** Built regex-based skill normalization to canonicalize variants across software domains. Deployed with 57 automated pytest tests, Docker containerization, and an interactive Streamlit UI.
 
 ---
 
-
-## 📊 GitHub Activity (Animated)
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divysaxena24&bg_color=0d1117&color=00C9FF&line=7F00FF&point=00C9FF&area=true&hide_border=true" />
-</p>
+### ⚡ [Briefly — Personal Productivity Assistant](https://github.com/divysaxena24/BrieflyAI) | [Live Demo](https://briefly-ai-tau.vercel.app/)
+> Full-stack productivity hub orchestrating multiple SaaS integrations and communication channels.
+- **Tech Stack:** Next.js, TypeScript, Node.js, PostgreSQL, Drizzle ORM, OAuth 2.0, Docker, GitHub Actions
+- **Key Features:** Multi-service orchestration engine handling concurrent API requests and error isolation across Gmail, Google Calendar, Drive, GitHub, Discord, and Telegram with E2E testing and CI/CD pipelines.
 
 ---
 
-## 🏆 Honors & Awards
+## 🏆 Achievements & Recognition
 
-- 🏆 **Hacknovate 6.0 National Hackathon** - Ranked Top 45 among 180+ teams.
-- 💡 **Smart India Hackathon 2025** - Top 45 finalist out of 600+ teams.
-- 🚀 **Reckon 7.0 Hackathon** - Runner-Up in the Simpli AI track.
-- 👨‍💻 **LeetCode** - Solved 225+ problems covering DSA fundamentals. [(Profile)](https://leetcode.com/u/divya_2402/)
+- 🧩 **LeetCode:** Solved **370+ problems** across Data Structures & Algorithms (Arrays, Graphs, Dynamic Programming, Trees). [(Profile)](https://leetcode.com/u/divya_2402/)
+- 🌐 **Open Source:** Contributed **45+ pull requests (18+ merged)** across 5+ open-source repositories via **GSSoC** and **OSCI**.
+- 🚀 **Smart India Hackathon (SIH) 2025 & 2026:** Cleared internal rounds and finished among the **Top 45 teams** out of 600+ teams in both editions.
+- 🥇 **Reckon 7.0 Hackathon:** Secured **Runner-Up** in the *Simpli AI* track for building an AI-driven solution.
+
+---
+
+## 📊 Stats & Activity
 
 <p align="center">
   <a href="https://leetcode.com/u/divya_2402/">
@@ -136,22 +122,17 @@ My goal is to leverage AI and Full-Stack expertise to solve complex problems and
   </a>
 </p>
 
----
-
-## 📌 Fun Facts
-
-- ☕ Tea keeps my code running
-- 🏸 I love badminton and table tennis
-- 🎤 Singing is my stress-buster
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divysaxena24&bg_color=0d1117&color=00C9FF&line=7F00FF&point=00C9FF&area=true&hide_border=true" />
+</p>
 
 ---
 
-## 📫 Let’s Connect
+## 📫 Let's Connect
 
-- 💼 **LinkedIn:** [linkedin.com/in/divyasaxena24](https://www.linkedin.com/in/divyasaxena24)  
-- 📧 **Email:** divysaxena2402@gmail.com  
-
----
+- 💼 **LinkedIn:** [linkedin.com/in/divyasaxena24](https://www.linkedin.com/in/divyasaxena24)
+- 🐙 **GitHub:** [github.com/divysaxena24](https://github.com/divysaxena24)
+- 📧 **Email:** [divysaxena2402@gmail.com](mailto:divysaxena2402@gmail.com)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7F00FF&height=120&section=footer"/>
