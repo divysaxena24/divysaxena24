@@ -43,7 +43,7 @@
 
 ## 💼 Experience
 
-### 🔬 **Research Intern — Parallel Computing & Graph Algorithms**
+### 🔬 **Research Intern - Parallel Computing & Graph Algorithms**
 **International Institute of Information Technology Hyderabad (IIITH)** *(May 2026 – July 2026 | Hyderabad, India)*  
 *Supervised by Prof. Kishore Kothapalli, Dean of Academics*  
 - **Graph Algorithm Optimization:** Optimized BFS-based triangle counting on large-scale graphs using OpenMP and edge-level parallelism, achieving a **6x speedup (900ms → 150ms)** on the SNAP ego-Facebook dataset (88K nodes, 1.3M edges).  
@@ -77,28 +77,28 @@
 
 ## 🚀 Featured Projects
 
-### 🧠 [Saarthi — GenAI Career Intelligence Platform](https://github.com/divysaxena24/Saarthi) | [Live Demo](https://saarthi-cyan.vercel.app/)
+### 🧠 [Saarthi - GenAI Career Intelligence Platform](https://github.com/divysaxena24/Saarthi) | [Live Demo](https://saarthi-cyan.vercel.app/)
 > Production-grade GenAI career intelligence platform delivering personalized resume optimization, career coaching, and roadmap generation.
 - **Tech Stack:** Next.js, TypeScript, PostgreSQL, Drizzle ORM, Groq LLMs, Inngest, Clerk, Docker, GitHub Actions
 - **Key Features:** Engineered LLM-powered AI agents for multi-step career workflows and built a 3-pane Resume Architect featuring real-time diagnostics, live preview, PDF export, and low-latency Groq LPU inference.
 
 ---
 
-### 🛡️ [JobClarity — ML-Based Job Fraud Detection](https://github.com/divysaxena24/JobClarity) | [Live Demo](https://jobclarity.vercel.app/)
+### 🛡️ [JobClarity - ML-Based Job Fraud Detection](https://github.com/divysaxena24/JobClarity) | [Live Demo](https://jobclarity.vercel.app/)
 > Microservice platform predicting fraudulent job postings using machine learning and explainable AI.
 - **Tech Stack:** Python, XGBoost, FastAPI, Next.js, scikit-learn, MLflow, SHAP, Docker, GitHub Actions, Vercel
 - **Key Features:** Achieved an **82% F1-score** training an XGBoost classifier on 17,880+ job postings. Integrated MLflow for experiment tracking, SHAP for model interpretability, and FastAPI microservice with inference caching.
 
 ---
 
-### 🎯 [SkillSync — NLP-Powered Resume-Job Description Matching](https://github.com/divysaxena24/SkillSync) | [Live Demo](https://skill1sync.streamlit.app/)
+### 🎯 [SkillSync - NLP-Powered Resume-Job Description Matching](https://github.com/divysaxena24/SkillSync) | [Live Demo](https://skill1sync.streamlit.app/)
 > Automated NLP application quantifying candidate-role compatibility and pinpointing skill gaps.
 - **Tech Stack:** Python, NLP, TF-IDF, Cosine Similarity, Streamlit, Docker, pytest, GitHub Actions (CI/CD), GHCR
 - **Key Features:** Built regex-based skill normalization to canonicalize variants across software domains. Deployed with 57 automated pytest tests, Docker containerization, and an interactive Streamlit UI.
 
 ---
 
-### ⚡ [Briefly — Personal Productivity Assistant](https://github.com/divysaxena24/BrieflyAI) | [Live Demo](https://briefly-ai-tau.vercel.app/)
+### ⚡ [Briefly - Personal Productivity Assistant](https://github.com/divysaxena24/BrieflyAI) | [Live Demo](https://briefly-ai-tau.vercel.app/)
 > Full-stack productivity hub orchestrating multiple SaaS integrations and communication channels.
 - **Tech Stack:** Next.js, TypeScript, Node.js, PostgreSQL, Drizzle ORM, OAuth 2.0, Docker, GitHub Actions
 - **Key Features:** Multi-service orchestration engine handling concurrent API requests and error isolation across Gmail, Google Calendar, Drive, GitHub, Discord, and Telegram with E2E testing and CI/CD pipelines.
